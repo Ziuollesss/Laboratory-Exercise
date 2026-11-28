@@ -1,0 +1,174 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Ticket Submission</title>
+    <-
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <h1>Ticket Submission</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#Submit">Submit Ticket</a>
+      <a href="#pending">Pending Tickets</a>
+    </nav>
+
+    <main>
+      <section id="Submit" class="page-section">
+        <h2>Submit a Ticket</h2>
+
+        <p>
+          Please fill out the form below to submit a ticket for your issue. All
+          fields are required unless otherwise specified.
+        </p>
+
+        <form id="ticketForm">
+          <label for="EmployeeId">Employee ID:</label>
+          <input
+            type="text"
+            id="EmployeeId"
+            name="EmployeeId"
+            minlength="6"
+            maxlength="7"
+            placeholder="TS-001"
+            required
+            class="Input_1"
+          />
+
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="John Doe"
+            required
+            class="Input_1"
+          />
+
+          <label for="department">Department:</label>
+          <input
+            type="text"
+            id="department"
+            name="department"
+            placeholder="Information Technology"
+            required
+            class="Input_1"
+          />
+
+          <label for="email">Company Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="john.doe@company.com"
+            required
+            class="Input_1"
+          />
+
+          <label for="category">Issue Category:</label>
+          <select id="category" name="category" class="Input_1" required>
+            <option value="">Select a category</option>
+            <option value="technical">Technical Issue</option>
+            <option value="billing">Billing Problem</option>
+            <option value="account">Account Problem</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label>Priority Level:</label>
+
+          <input type="radio" id="low" name="priority" value="low" required />
+          <label for="low">Low</label>
+
+          <input type="radio" id="medium" name="priority" value="medium" />
+          <label for="medium">Medium</label>
+
+          <input type="radio" id="high" name="priority" value="high" />
+          <label for="high">High</label>
+
+          <label for="dateReported">Date Reported:</label>
+          <input
+            type="date"
+            id="dateReported"
+            name="dateReported"
+            min="2026-01-01"
+            required
+            class="Input_1"
+          />
+
+          <label for="attachment">File Attachment:</label>
+          <input type="file" id="attachment" name="attachment" />
+
+          <label for="issue">Issue Description:</label>
+          <textarea id="issue" name="issue" required class="Input_1"></textarea>
+
+          <input
+            type="checkbox"
+            id="confirmation"
+            name="confirmation"
+            required
+          />
+
+          <label for="confirmation">
+            I confirm that the information provided is correct.
+          </label>
+
+          <button type="submit" class="submit-button">Submit Ticket</button>
+        </form>
+      </section>
+
+      <aside>
+        <h2>Reminder</h2>
+        <p>Processing of ticket submissions may take up to 24 hours.</p>
+      </aside>
+
+      <section id="pending" class="page-section">
+        <h2>Pending Ticket Submissions</h2>
+
+        <table class="ticket-table">
+          <thead>
+            <tr>
+              <th>Employee ID</th>
+              <th>Name</th>
+              <th>Issue</th>
+              <th>Priority</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>TS-001</td>
+              <td>John</td>
+              <td>Technical Issue</td>
+              <td>High</td>
+              <td>Pending</td>
+            </tr>
+
+            <tr>
+              <td>TS-002</td>
+              <td>Mary</td>
+              <td>Billing Problem</td>
+              <td>Medium</td>
+              <td>Pending</td>
+            </tr>
+
+            <tr>
+              <td>TS-003</td>
+              <td>Alex</td>
+              <td>Account Problem</td>
+              <td>Low</td>
+              <td>Pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>© 2026 IT Ticket Submission. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
